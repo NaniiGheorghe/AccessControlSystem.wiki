@@ -50,6 +50,9 @@ Given following functional requirements:
 | [`ACS12`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/12) | The ability of the administrator to export a statistic about how much time stayed a person in the office during a period of time. |
 | [`ACS13`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/13) | The ability of the administrator to link a physical door look with a entity in the system.|
 
+## Non Functional Requirements
+Given following non functional requirements:
+
 
 
 
