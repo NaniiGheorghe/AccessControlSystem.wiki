@@ -8,7 +8,7 @@
 
    * [Functional Requirements](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#functional-requirements)
    * [Non Functional Requirements](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#non-functional-requirements)
-   * [Viewpoint Catalog](https://www.google.com)
+   * [Viewpoint Catalog](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#viewpoint-catalog)
      * [Functional View point](https://www.google.com)
        * [Functional system components](https://www.google.com)
      * [Development view point](https://www.google.com)
