@@ -36,7 +36,7 @@ Given following functional requirements:
 
 | Epic Link  | Description | 
 | :-------------: | -------------| 
-| [`ACS-1`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/1) | The ability of the user/administrator to open a door lock(if has access to it) using an electronic key or fingerprint. |
+| [`ACS1`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/1) | The ability of the user/administrator to open a door lock(if has access to it) using an electronic key or fingerprint. |
 | [`ACS-2`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/2) | The ability of the user/administrator to login in the system to access his personal data(web/mobile).|
 | [`ACS-3`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/3) | The ability of the user to see all his accessible/inaccessible door locks(web/mobile). |
 | [`ACS-4`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/4) | The ability of the user to request access to a specific office room(web/mobile).|
