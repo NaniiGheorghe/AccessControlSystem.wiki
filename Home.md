@@ -1,4 +1,3 @@
-````````````````
 | Document status | `DRAFT`| 
 | ------------- | -------------| 
 | **Document owner** | Nanii Gheorghe|
