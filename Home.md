@@ -67,6 +67,9 @@ Given following non functional requirements:
 | [`ACSNFR9`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/22) | They ability of the system to store user password hashed.|
 | [`ACSNFR10`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/23) | They ability of the system to handle 70 requests per second (web).|
 
+## Viewpoint Catalog
+
+
 
 
 
