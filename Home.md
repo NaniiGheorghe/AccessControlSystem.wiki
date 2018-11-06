@@ -6,7 +6,7 @@
 
 ### Table of contents
 
-   * [Functional Requirements](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Software-Documentation#functional-requirements)
+   * [Functional Requirements](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#functional-requirements)
    * [Non Functional Requirements](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#non-functional-requirements)
    * [Viewpoint Catalog](https://www.google.com)
      * [Functional View point](https://www.google.com)
