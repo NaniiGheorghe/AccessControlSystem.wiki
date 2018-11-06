@@ -33,5 +33,12 @@
    * [References](https://www.google.com)
 
 ## Functional Requirements
+Given following FRs:
+||
+
+
+
+
+
 
 
