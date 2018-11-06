@@ -39,13 +39,17 @@ Given following functional requirements:
 | ------------- | -------------| 
 | [`ACS-1`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/1) | The ability of the user/administrator to open a door lock(if has access to it) using an electronic key or fingerprint. |
 | [`ACS-2`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/2) | The ability of the user/administrator to login in the system to access his personal data(web/mobile).|
- [`ACS-2`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/2) | The ability of the user/administrator to login in the system to access his personal data(web/mobile).|
- [`ACS-2`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/2) | The ability of the user/administrator to login in the system to access his personal data(web/mobile).|
- [`ACS-2`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/2) | The ability of the user/administrator to login in the system to access his personal data(web/mobile).|
- [`ACS-2`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/2) | The ability of the user/administrator to login in the system to access his personal data(web/mobile).|
- [`ACS-2`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/2) | The ability of the user/administrator to login in the system to access his personal data(web/mobile).|
- [`ACS-2`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/2) | The ability of the user/administrator to login in the system to access his personal data(web/mobile).|
- [`ACS-2`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/2) | The ability of the user/administrator to login in the system to access his personal data(web/mobile).|
+| [`ACS-3`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/3) | The ability of the user to see all his accessible/inaccessible door locks(web/mobile). |
+| [`ACS-4`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/4) | The ability of the user to request access to a specific office room(web/mobile).|
+| [`ACS-5`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/5) | The ability of the administrator to give access to a user to a specific office room|
+| [`ACS-6`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/6) | The ability of the administrator to create a new office room.|
+| [`ACS-7`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/7) | The ability of the administrator to create a new door lock.|
+| [`ACS-8`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/8) | The ability of the administrator to link a room with a door lock.|
+| [`ACS-9`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/9) | The ability of the administrator to see all entries and exits for in a room.|
+| [`ACS-10`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/10) | The ability of the administrator to see all entries and exits for a user.|
+| [`ACS-11`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/11) | The ability of the administrator to see how much time stayed a person in the office in a specific day.|
+| [`ACS-12`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/12) | The ability of the administrator to export a statistic about how much time stayed a person in the office during a period of time. |
+| [`ACS-13`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/13) | The ability of the administrator to link a physical door look with a entity in the system.|
 
 
 
