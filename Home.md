@@ -37,7 +37,7 @@ Given following functional requirements:
 
 | Epic Link  | Description | 
 | :-------------: | -------------| 
-| [`ACS1`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/1) | The ability of the user/administrator to open a door lock(if has access to it) using an electronic key or fingerprint. |
+| [`ACSFR1`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/1) | The ability of the user/administrator to open a door lock(if has access to it) using an electronic key or fingerprint. |
 | [`ACS2`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/2) | The ability of the user/administrator to login in the system to access his personal data(web/mobile).|
 | [`ACS3`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/3) | The ability of the user to see all his accessible/inaccessible door locks(web/mobile). |
 | [`ACS4`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/4) | The ability of the user to request access to a specific office room(web/mobile).|
@@ -53,6 +53,18 @@ Given following functional requirements:
 
 ## Non Functional Requirements
 Given following non functional requirements:
+| Epic Link  | Description | 
+| :-------------: | -------------| 
+| [`ACS`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/1) | The ability of the user/administrator to open a door lock(if has access to it) using an electronic key or fingerprint. |
+| [`ACS15`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/2) | The ability of the user/administrator to login in the system to access his personal data(web/mobile).|
+| [`ACS3`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/3) | The ability of the user to see all his accessible/inaccessible door locks(web/mobile). |
+| [`ACS4`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/4) | The ability of the user to request access to a specific office room(web/mobile).|
+| [`ACS5`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/5) | The ability of the administrator to give access to a user to a specific office room|
+| [`ACS6`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/6) | The ability of the administrator to create a new office room.|
+| [`ACS7`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/7) | The ability of the administrator to create a new door lock.|
+| [`ACS8`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/8) | The ability of the administrator to link a room with a door lock.|
+| [`ACS9`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/9) | The ability of the administrator to see all entries and exits for in a room.|
+| [`ACS10`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/10) | The ability of the administrator to see all entries and exits for a user.|
 
 
 
