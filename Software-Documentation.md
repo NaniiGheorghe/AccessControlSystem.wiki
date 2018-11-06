@@ -33,9 +33,13 @@
    * [References](https://www.google.com)
 
 ## Functional Requirements
-Given following FRs:
-||
+Given following functional requirements:
 
+| Epic Link  | Description | 
+| ------------- | -------------| 
+| https://github.com/NaniiGheorghe/AccessControlSystem/issues/1 
+***
+| |
 
 
 
