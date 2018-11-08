@@ -9,7 +9,7 @@
    * [Functional Requirements](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#functional-requirements)
    * [Non Functional Requirements](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#non-functional-requirements)
    * [Viewpoint Catalog](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#viewpoint-catalog)
-     * [Functional View point](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Home/_edit#functional-view-point)
+     * [Functional View point](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#functional-view-point)
        * [Functional system components](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Home/_edit#functional-system-components)
      * [Information Viewpoint](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Home/_edit#information-viewpoint)
        * [Class diagram](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Home/_edit#class-diagram)
