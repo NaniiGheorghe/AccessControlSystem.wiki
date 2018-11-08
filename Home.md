@@ -9,10 +9,10 @@
    * [Functional Requirements](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#functional-requirements)
    * [Non Functional Requirements](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#non-functional-requirements)
    * [Viewpoint Catalog](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#viewpoint-catalog)
-     * [Functional View point](https://www.google.com)
-       * [Functional system components](https://www.google.com)
-     * [Development view point](https://www.google.com)
-       * [Layers](https://www.google.com)
+     * [Functional View point](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Home/_edit#functional-view-point)
+       * [Functional system components](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Home/_edit#functional-system-components)
+     * [Development view point](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Home/_edit#development-view-point)
+       * [Layers](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Home/_edit#layers)
    * [Perspective Catalog](https://www.google.com)
      * [Performance](https://www.google.com)
      * [Availability](https://www.google.com)
@@ -68,9 +68,9 @@ Given following non functional requirements:
 | [`ACSNFR10`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/23) | They ability of the system to handle 70 requests per second (web).|
 
 ## Viewpoint Catalog
-  ### Functional View point
+### Functional View point
+##### Functional system components
+![Functional system components](https://github.com/NaniiGheorghe/AccessControlSystem/blob/master/Functional%20system%20components.jpg)
 
-
-
-
-
+### Development view point
+#### Layers
