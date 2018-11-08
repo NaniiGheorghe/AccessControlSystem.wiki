@@ -83,4 +83,6 @@ Given following non functional requirements:
 #### Layers
 ![Layers](https://github.com/NaniiGheorghe/AccessControlSystem/blob/master/Layers%20(2).jpg)
 
+### Development view point
+![Development view point](https://github.com/NaniiGheorghe/AccessControlSystem/blob/master/DeploymentViewPoint.jpg)
 
