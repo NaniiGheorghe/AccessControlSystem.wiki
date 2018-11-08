@@ -75,5 +75,5 @@ Given following non functional requirements:
 
 ### Deployment view point
 #### Deployment view point diagram
-![Deployment view point](https://github.com/NaniiGheorghe/AccessControlSystem/blob/master/DeploymentViewPoint.jpg)
+![Deployment view point](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#deployment-view-point-diagram)
 
