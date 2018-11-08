@@ -19,10 +19,10 @@
        * [Deployment Viewpoint Diagram](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#deployment-view-point-diagram)
    * [Quality Attributes](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#quality-attributes)
      * [Performance](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#performance)
-     * [Availability](https://www.google.com)
-     * [Usability](https://www.google.com)
-     * [Modifiability](https://www.google.com)
-     * [Interoperability](https://www.google.com)
+     * [Availability](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#availability)
+     * [Usability](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#usability)
+     * [Modifiability](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#modifiability)
+     * [Interoperability](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#interoperability)
    * [References](https://www.google.com)
 
 ## Functional Requirements
