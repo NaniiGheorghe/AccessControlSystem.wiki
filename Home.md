@@ -68,6 +68,7 @@ Given following non functional requirements:
 | [`ACSNFR10`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/23) | They ability of the system to handle 70 requests per second (web).|
 
 ## Viewpoint Catalog
+  ### Functional View point
 
 
 
