@@ -11,6 +11,8 @@
    * [Viewpoint Catalog](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#viewpoint-catalog)
      * [Functional View point](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Home/_edit#functional-view-point)
        * [Functional system components](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Home/_edit#functional-system-components)
+     * [Information Viewpoint](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Home/_edit#information-viewpoint)
+       * [Class diagram](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Home/_edit#class-diagram)
      * [Development view point](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Home/_edit#development-view-point)
        * [Layers](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Home/_edit#layers)
    * [Perspective Catalog](https://www.google.com)
@@ -72,5 +74,11 @@ Given following non functional requirements:
 ##### Functional system components
 ![Functional system components](https://github.com/NaniiGheorghe/AccessControlSystem/blob/master/Functional%20system%20components.jpg)
 
+### Information Viewpoint
+#### Class diagram
+![Class diagram](https://github.com/NaniiGheorghe/AccessControlSystem/blob/master/Untitled%20Diagram.jpg)
+
 ### Development view point
 #### Layers
+![Layers](https://github.com/NaniiGheorghe/AccessControlSystem/blob/master/Functional%20system%20components.jpg)
+
