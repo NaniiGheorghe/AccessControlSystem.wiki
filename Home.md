@@ -11,7 +11,7 @@
    * [Viewpoint Catalog](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#viewpoint-catalog)
      * [Functional View point](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#functional-view-point)
        * [Functional system components](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#functional-system-components)
-     * [Information Viewpoint](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Home/_edit#information-viewpoint)
+     * [Information Viewpoint](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#information-viewpoint)
        * [Class diagram](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Home/_edit#class-diagram)
      * [Development view point](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Home/_edit#development-view-point)
        * [Layers](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Home/_edit#layers)
