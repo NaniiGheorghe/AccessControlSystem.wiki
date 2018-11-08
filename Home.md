@@ -16,6 +16,7 @@
      * [Development view point](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#development-view-point)
        * [Layers](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#layers)
      * [Deployment Viewpoint](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#development-view-point-1)
+       * [Deployment Viewpoint Diagram](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#development-view-point-1)
    * [Quality Attributes](https://www.google.com)
      * [Performance](https://www.google.com)
      * [Availability](https://www.google.com)
@@ -72,6 +73,7 @@ Given following non functional requirements:
 #### Layers
 ![Layers](https://github.com/NaniiGheorghe/AccessControlSystem/blob/master/Layers%20(2).jpg)
 
-### Development view point
-![Development view point](https://github.com/NaniiGheorghe/AccessControlSystem/blob/master/DeploymentViewPoint.jpg)
+### Deployment view point
+#### Deployment view point diagram
+![Deployment view point](https://github.com/NaniiGheorghe/AccessControlSystem/blob/master/DeploymentViewPoint.jpg)
 
