@@ -13,7 +13,7 @@
        * [Functional system components](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#functional-system-components)
      * [Information Viewpoint](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#information-viewpoint)
        * [Class diagram](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#class-diagram)
-     * [Development view point](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Home/_edit#development-view-point)
+     * [Development view point](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#development-view-point)
        * [Layers](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Home/_edit#layers)
    * [Perspective Catalog](https://www.google.com)
      * [Performance](https://www.google.com)
