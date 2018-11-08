@@ -80,6 +80,15 @@ Given following non functional requirements:
 ### Quality Attributes
 
 #### Performance
+The below Non Functional Requirements will determine the quality attribute - performance.
+
+| Epic Link  | Description | 
+| :-------------: | -------------| 
+| [`ACSNFR1`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/14) | The ability of the system to respond to a key event in max 2 sec.|
+| [`ACSNFR2`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/15) | The ability of the system to load each web page in max 2 sec.|
+| [`ACSNFR6`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/19) | The ability of the system to load each mobile page in max 2 sec.|
+| [`ACSNFR8`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/21) | The ability of the system to export a statistic in less than 4 sec.|
+| [`ACSNFR10`](https://github.com/NaniiGheorghe/AccessControlSystem/issues/23) | They ability of the system to handle 70 requests per second (web).|
 
 #### Availability
 
