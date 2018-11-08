@@ -14,7 +14,7 @@
      * [Information Viewpoint](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#information-viewpoint)
        * [Class diagram](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#class-diagram)
      * [Development view point](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#development-view-point)
-       * [Layers](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Home/_edit#layers)
+       * [Layers](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#layers)
    * [Perspective Catalog](https://www.google.com)
      * [Performance](https://www.google.com)
      * [Availability](https://www.google.com)
