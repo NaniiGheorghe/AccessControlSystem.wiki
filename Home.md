@@ -17,7 +17,7 @@
        * [Layers](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#layers)
      * [Deployment Viewpoint](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#deployment-view-point)
        * [Deployment Viewpoint Diagram](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#deployment-view-point-diagram)
-   * [Quality Attributes](https://www.google.com)
+   * [Quality Attributes](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#quality-attributes)
      * [Performance](https://www.google.com)
      * [Availability](https://www.google.com)
      * [Usability](https://www.google.com)
