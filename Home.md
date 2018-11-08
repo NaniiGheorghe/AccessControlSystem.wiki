@@ -78,4 +78,13 @@ Given following non functional requirements:
 ![Deployment view point](https://github.com/NaniiGheorghe/AccessControlSystem/blob/master/DeploymentViewPoint.jpg)
 
 ### Quality Attributes
+
 #### Performance
+
+#### Availability
+
+#### Usability
+
+#### Modifiability
+
+#### Interoperability
