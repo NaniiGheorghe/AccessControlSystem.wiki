@@ -80,5 +80,6 @@ Given following non functional requirements:
 
 ### Development view point
 #### Layers
-![Layers](https://github.com/NaniiGheorghe/AccessControlSystem/blob/master/Functional%20system%20components.jpg)
+![Layers](https://github.com/NaniiGheorghe/AccessControlSystem/blob/master/Layers%20(2).jpg)
+
 
