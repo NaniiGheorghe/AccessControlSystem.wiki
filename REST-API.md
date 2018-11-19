@@ -11,9 +11,9 @@ Below you will be able to find all available REST endpoints:
 | /delete_door_lock | Delete new Doorlock |
 | /create_office_room | Create new Office Room |
 | /delete_office_room | Delete Office Room |
-| /get_user | Get new User|
+| /get_user | Get Users based on queries|
 | /create_user | Create new User|
 | /delete_user | Delete User|
 | /login | Login|
-|/accesible_rooms | See all accessible door locks|
+| /accesible_rooms | See all accessible door locks|
 
