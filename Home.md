@@ -8,6 +8,7 @@
 
    * [Functional Requirements](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#functional-requirements)
    * [Non Functional Requirements](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#non-functional-requirements)
+   * [REST API](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/REST-API)
    * [Viewpoint Catalog](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#viewpoint-catalog)
      * [Functional View point](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#functional-view-point)
        * [Functional system components](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#functional-system-components)
@@ -24,6 +25,7 @@
      * [Modifiability](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#modifiability)
      * [Interoperability](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#interoperability)
    * [References](https://www.google.com)
+https://github.com/NaniiGheorghe/AccessControlSystem/wiki/REST-API
 
 ## Functional Requirements
 Given following functional requirements:
