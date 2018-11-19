@@ -6,9 +6,14 @@ Below you will be able to find all available REST endpoints:
 | :-------------: | -------------| 
 | /request_access | User is able to request acceess to a room |
 | /actions | Administrator should be able to see all actions based on a query |
-||
-||
-||
-||
-
+| /give_access | Give access |
+| /create_door_lock | Create new Doorlock |
+| /delete_door_lock | Delete new Doorlock |
+| /create_office_room | Create new Office Room |
+| /delete_office_room | Delete Office Room |
+| /get_user | Get new User|
+| /create_user | Create new User|
+| /delete_user | Delete User|
+| /login | Login|
+|/accesible_rooms | See all accessible door locks|
 
