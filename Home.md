@@ -65,19 +65,19 @@ Given following non functional requirements:
 ## Viewpoint Catalog
 ### Functional View point
 ##### Functional system components
-![Functional system components](https://github.com/NaniiGheorghe/AccessControlSystem/blob/master/Functional%20system%20components.jpg)
+![Functional system components](https://github.com/NaniiGheorghe/AccessControlSystem/blob/master/resources/Functional_system%20_components.jpg)
 
 ### Information Viewpoint
 #### Class diagram
-![Class diagram](https://github.com/NaniiGheorghe/AccessControlSystem/blob/master/Untitled%20Diagram.jpg)
+![Class diagram](https://github.com/NaniiGheorghe/AccessControlSystem/blob/master/resources/Class_diagram.jpg)
 
 ### Development view point
 #### Layers
-![Layers](https://github.com/NaniiGheorghe/AccessControlSystem/blob/master/Layers%20(2).jpg)
+![Layers](https://github.com/NaniiGheorghe/AccessControlSystem/blob/master/resources/Devepment_layers.jpg)
 
 ### Deployment view point
 #### Deployment view point diagram
-![Deployment view point](https://github.com/NaniiGheorghe/AccessControlSystem/blob/master/Deployment_diagram.jpg)
+![Deployment view point](https://github.com/NaniiGheorghe/AccessControlSystem/blob/master/resources/Deployment_diagram.jpg)
 
 ### Quality Attributes
 
