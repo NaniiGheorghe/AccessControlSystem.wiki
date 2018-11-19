@@ -1,4 +1,4 @@
-The API description is available [here](https://app.swaggerhub.com/apis-docs/NaniiGheorghe/acs/1.0.0#/).
+Full API description is available [here](https://app.swaggerhub.com/apis-docs/NaniiGheorghe/acs/1.0.0#/).
 
 Below you will be able to find all available REST endpoints: 
 
