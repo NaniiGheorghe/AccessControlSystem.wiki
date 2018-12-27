@@ -14,6 +14,7 @@
        * [Functional system components](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#functional-system-components)
      * [Information Viewpoint](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#information-viewpoint)
        * [Class diagram](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#class-diagram)
+       * [Entity relationship diagram]()
      * [Development view point](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#development-view-point)
        * [Layers](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#layers)
      * [Deployment Viewpoint](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#deployment-view-point)
@@ -70,6 +71,7 @@ Given following non functional requirements:
 ### Information Viewpoint
 #### Class diagram
 ![Class diagram](https://github.com/NaniiGheorghe/AccessControlSystem/blob/master/resources/Class_diagram.jpg)
+#### Entity relationship diagram(https://github.com/NaniiGheorghe/AccessControlSystem/blob/master/resources/Screenshot_11.png)
 
 ### Development view point
 #### Layers
