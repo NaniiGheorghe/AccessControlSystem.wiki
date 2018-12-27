@@ -14,7 +14,7 @@
        * [Functional system components](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#functional-system-components)
      * [Information Viewpoint](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#information-viewpoint)
        * [Class diagram](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#class-diagram)
-       * [Entity relationship diagram]()
+       * [Entity relationship diagram](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#entity-relationship-diagram)
      * [Development view point](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#development-view-point)
        * [Layers](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#layers)
      * [Deployment Viewpoint](https://github.com/NaniiGheorghe/AccessControlSystem/wiki#deployment-view-point)
