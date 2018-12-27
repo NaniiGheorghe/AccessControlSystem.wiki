@@ -71,7 +71,8 @@ Given following non functional requirements:
 ### Information Viewpoint
 #### Class diagram
 ![Class diagram](https://github.com/NaniiGheorghe/AccessControlSystem/blob/master/resources/Class_diagram.jpg)
-#### Entity relationship diagram(https://github.com/NaniiGheorghe/AccessControlSystem/blob/master/resources/Screenshot_11.png)
+#### Entity relationship diagram
+![Entity relationship diagram](https://github.com/NaniiGheorghe/AccessControlSystem/blob/master/resources/Screenshot_11.png)
 
 ### Development view point
 #### Layers
