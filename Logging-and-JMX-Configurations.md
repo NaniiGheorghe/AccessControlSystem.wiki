@@ -17,4 +17,4 @@ Logging was added using library Simple Logging Facade for Java (SLF4J)
 ### JMX
 Was created a MXBean for editing logging level when the server runs. The bean is registered in the main method using MBeanServer. 
 As a result using JConsole you can edit the log level in run time
- ![](https://github.com/NaniiGheorghe/AccessControlSystem/blob/master/resources/Screenshot_9.png)
+ ![](https://github.com/NaniiGheorghe/AccessControlSystem/blob/master/git_resources/Screenshot_9.png)
