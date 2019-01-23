@@ -29,5 +29,12 @@ Below you will be able to find all available REST endpoints:
 | /api/v1/officeroom/accessible_rooms/{employee_id}/ | POST |  See all accessible rooms |
 | /api/v1/user/login| GET  | Login |
 
+### Authentication
 
+When user is registered in the database is stored a new hashed value, the password is encrypted using spring encoder BCryptPasswordEncoder. 
+
+When user tries to login in the system based on hashed password from db and current date a new token is generated, the token is returned through REST back to the client.
+
+The client stores the token in the cookies file. Every time when the user access the system client validate with server if the token is still active, if not, the user is redirected in the login page.
+ 
 
