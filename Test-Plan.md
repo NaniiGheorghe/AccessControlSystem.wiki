@@ -6,8 +6,8 @@
 | [TC-1](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Test-Plan#1-tc-1) | The ability of the user/administrator to open a door lock(if has access to it) using an electronic key or fingerprint. |
 | [TC-2](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Test-Plan#tc-2) | The ability of the administrator to create a new office room. |
 | [TC-3](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Test-Plan#tc-3) | The ability of the administrator to give access to a user to a specific office room |
-| TC-4 |  The ability of the user to see all his accessible/inaccessible door locks(web/mobile). |
-| TC-5 | The ability of the administrator to create a new user. |
+| TC-4 | The ability of the user to see all his accessible/inaccessible door locks(web/mobile). |
+| TC-5 | The ability of the administrator to delete a user. |
 
 
 ### Objective: 
@@ -81,13 +81,7 @@ Testing basic flows for purpose features.
 
 #### Instructions
 
-| Step No. |  Step description | Expected result  | 
-| :-------------: |  -------------|  -------------| 
-| 1. | Open web interface (localhost:4200) | The web interface is loaded |
-| 2. | Navigate and click on 'User' tab | The user table content is loaded |
-| 3. | Click on 'Create' button | Create user pop-up appear |
-| 4. | Fill in all fields with Input data (given data) | All fields are filled in |
-| 5. | Click 'Ok' button | The pop-up disappear and a new user appear in content table |
+v
 
 #### Notes
 
@@ -165,4 +159,39 @@ Testing basic flows for purpose features.
 
 #### Notes
 
-* Maybe is not implemented yet, check with developer :V.
+* Maybe that functionality is not implemented yet, check with developer ✌️ .
+
+# TC-5
+
+### Feature: The ability of the administrator to delete a user..
+
+ **given** 
+> the web interface is started 
+
+**when** 
+> I click 'Delete' button in 'User' overview
+**and** checkbox is selected for a user
+**and** click 'Ok' button
+
+**then** 
+> selected user is deleted.
+
+* My test environment has been set up correctly
+* The web interface is started and I'm logged in as an administrator
+
+#### Input data
+
+- Deleted username: gnanii
+
+#### Instructions
+
+| Step No. |  Step description | Expected result  | 
+| :-------------: |  -------------|  -------------| 
+| 1. | Open web interface (localhost:4200) | The web interface is loaded |
+| 2. | Navigate and click on 'User' tab | The user table content is loaded |
+| 3. | Select checkbox with username gnanii | Check box is selected |
+| 4. | Click on 'Delete' button | User is removed from table content |
+
+#### Notes
+
+- 
