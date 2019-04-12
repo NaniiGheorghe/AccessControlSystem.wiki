@@ -48,16 +48,18 @@ Testing basic flows for purpose features.
 
 * Scanner could not read the finger from first time.
 
-## 1. TC-1
-
+## 1. TC-2
+The ability of the administrator to create a new office room.
  **given** 
-> my test environment has been set up correctly
+> the web interface is started 
 
 **when** 
-> I scan my finger
+> I click create button in 'User' overview
+**and** fill in all fields
+**and** click 'Ok' button
 
 **then** 
-> The door should unlock, and the green bulb must light up.
+> A new used should be created
 
 ### Pre-conditions
 
