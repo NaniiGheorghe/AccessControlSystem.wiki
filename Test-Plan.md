@@ -59,109 +59,32 @@ The ability of the administrator to create a new office room.
 **and** click 'Ok' button
 
 **then** 
-> A new used should be created
+> the web interface is started 
 
-### Pre-conditions
+#### Pre-conditions
 
 * My test environment has been set up correctly
+* The web interface is started 
 
-### Input data
+#### Input data
 
-* Finger scan
+* Credentials for a new user: 
+1. Username - gnanii
+2. First name - Gicu
+3. Last name - Nanii
+4. Position - developer
+5. Password - pass
 
-### Instructions
+#### Instructions
 
 | Step No. |  Step description | Expected result  | 
 | :-------------: |  -------------|  -------------| 
-| 1. | Scan finger | Door unlock and green bulb must light up.|
+| 1. | Open web interface (localhost:4200) | The web interface is loaded |
+| 2. | Navigate and click on 'User' tab | The user table content is loaded |
+| 3. | Click on 'Create' button | Create user pop-up appear |
+| 4. | Fill in all fields with Input data (given data) | All fields are filled in |
+| 5. | Click 'Ok' button | The pop-up disappear and a new user appear in content table |
 
-### Notes
+#### Notes
 
-* Scanner could not read the finger from first time.
-
-## 1. TC-1
-
- **given** 
-> my test environment has been set up correctly
-
-**when** 
-> I scan my finger
-
-**then** 
-> The door should unlock, and the green bulb must light up.
-
-### Pre-conditions
-
-* My test environment has been set up correctly
-
-### Input data
-
-* Finger scan
-
-### Instructions
-
-| Step No. |  Step description | Expected result  | 
-| :-------------: |  -------------|  -------------| 
-| 1. | Scan finger | Door unlock and green bulb must light up.|
-
-### Notes
-
-* Scanner could not read the finger from first time.
-
-## 1. TC-1
-
- **given** 
-> my test environment has been set up correctly
-
-**when** 
-> I scan my finger
-
-**then** 
-> The door should unlock, and the green bulb must light up.
-
-### Pre-conditions
-
-* My test environment has been set up correctly
-
-### Input data
-
-* Finger scan
-
-### Instructions
-
-| Step No. |  Step description | Expected result  | 
-| :-------------: |  -------------|  -------------| 
-| 1. | Scan finger | Door unlock and green bulb must light up.|
-
-### Notes
-
-* Scanner could not read the finger from first time.
-
-## 1. TC-1
-
- **given** 
-> my test environment has been set up correctly
-
-**when** 
-> I scan my finger
-
-**then** 
-> The door should unlock, and the green bulb must light up.
-
-### Pre-conditions
-
-* My test environment has been set up correctly
-
-### Input data
-
-* Finger scan
-
-### Instructions
-
-| Step No. |  Step description | Expected result  | 
-| :-------------: |  -------------|  -------------| 
-| 1. | Scan finger | Door unlock and green bulb must light up.|
-
-### Notes
-
-* Scanner could not read the finger from first time.
+* No validation on password are required.
