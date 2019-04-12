@@ -1,4 +1,4 @@
-# # # Test plan for next features: 
+# Test plan for next features: 
 * The ability of the user/administrator to open a door lock(if has access to it) using an electronic key or fingerprint.
 * The ability of the administrator to create a new office room.
 * The ability of the administrator to give access to a user to a specific office room
