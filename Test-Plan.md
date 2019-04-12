@@ -30,24 +30,20 @@ Testing basic flows for purpose features.
 **then** 
 > The door should unlock, and the green bulb must light up.
 
-# Pre-conditions
+## Pre-conditions
 
-* <environment setup>
+* My test environment has been set up correctly
 
 h2. Input data
 
-# <some sort of title>
-#* <data>
-
-h2. Prerequisites
-
-# <instructions for setting up test>
+# Finger scan
 
 h2. Instructions
 
-|| Step No. || Step description || Expected result ||
-| 1. | <what a tester should do> | <what a tester should see when they do that> |
+| Step No. |  Step description | Expected result  | 
+| :-------------: |  -------------|  -------------| 
+| 1. | Scan finger | Door unlock and green bulb must light up.|
 
 h2. Notes
 
-* <any notes>
+* Scanner could not read the finger from first time.
