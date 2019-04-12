@@ -34,16 +34,16 @@ Testing basic flows for purpose features.
 
 * My test environment has been set up correctly
 
-h2. Input data
+## Input data
 
-# Finger scan
+* Finger scan
 
-h2. Instructions
+## Instructions
 
 | Step No. |  Step description | Expected result  | 
 | :-------------: |  -------------|  -------------| 
 | 1. | Scan finger | Door unlock and green bulb must light up.|
 
-h2. Notes
+## Notes
 
 * Scanner could not read the finger from first time.
