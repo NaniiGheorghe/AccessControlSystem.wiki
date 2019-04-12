@@ -19,7 +19,7 @@ Testing basic flows for purpose features.
 
 # Test cases
 
-## 1. TC-1
+# 1. TC-1
 
  **given** 
 > my test environment has been set up correctly
@@ -34,21 +34,21 @@ Testing basic flows for purpose features.
 
 * My test environment has been set up correctly
 
-### Input data
+#### Input data
 
 * Finger scan
 
-### Instructions
+#### Instructions
 
 | Step No. |  Step description | Expected result  | 
 | :-------------: |  -------------|  -------------| 
 | 1. | Scan finger | Door unlock and green bulb must light up.|
 
-### Notes
+#### Notes
 
 * Scanner could not read the finger from first time.
 
-## 1. TC-2
+# TC-2
 The ability of the administrator to create a new office room.
  **given** 
 > the web interface is started 
