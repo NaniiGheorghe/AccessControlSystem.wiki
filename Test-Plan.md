@@ -6,8 +6,8 @@
 | [TC-1](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Test-Plan#1-tc-1) | The ability of the user/administrator to open a door lock(if has access to it) using an electronic key or fingerprint. |
 | [TC-2](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Test-Plan#tc-2) | The ability of the administrator to create a new office room. |
 | [TC-3](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Test-Plan#tc-3) | The ability of the administrator to give access to a user to a specific office room |
-| TC-4 | The ability of the user to see all his accessible/inaccessible door locks(web/mobile). |
-| TC-5 | The ability of the administrator to delete a user. |
+| [TC-4](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Test-Plan#tc-4) | The ability of the user to see all his accessible/inaccessible door locks(web/mobile). |
+| [TC-5](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Test-Plan#tc-5) | The ability of the administrator to delete a user. |
 
 
 ### Objective: 
