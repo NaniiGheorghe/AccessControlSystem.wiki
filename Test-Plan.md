@@ -59,7 +59,7 @@ The ability of the administrator to create a new office room.
 **and** click 'Ok' button
 
 **then** 
-> the web interface is started 
+> a new user is created
 
 #### Pre-conditions
 
@@ -88,3 +88,45 @@ The ability of the administrator to create a new office room.
 #### Notes
 
 * No validation on password are required.
+
+# TC-3
+The ability of the administrator to give access to a user to a specific office room
+
+ **given** 
+> the web interface is started and I'm logged in as an administrator
+
+**when** 
+> I click 'create' button in 'Access Management' overview
+**and** fill in all fields
+**and** click 'Ok' button
+
+**then** 
+> a new access is created
+
+#### Pre-conditions
+
+* My test environment has been set up correctly
+* The web interface is started and I'm logged in as an administrator
+
+#### Input data
+
+* Credentials for an administrator are: 
+1. Username - gnanii
+5. Password - pass
+* New added access data are: 
+1. User - Gicu Nanii
+2. Room = Development
+3. Door - Door1
+
+#### Instructions
+
+| Step No. |  Step description | Expected result  | 
+| :-------------: |  -------------|  -------------| 
+| 1. | Navigate and click on 'Access Management' tab | The access management table content is loaded |
+| 2. | Click on 'Create' button | Create access management pop-up appear |
+| 3. | Fill in all fields with Input data (given data) | All fields are filled in |
+| 4. | Click 'Ok' button | The pop-up disappear and a access appear in content table |
+
+#### Notes
+
+* Can be used drop-down from selecting user.
