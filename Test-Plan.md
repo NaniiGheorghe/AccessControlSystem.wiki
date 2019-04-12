@@ -21,6 +21,8 @@ Testing basic flows for purpose features.
 
 # TC-1
 
+### Feature: The ability of the user/administrator to open a door lock(if has access to it) using an electronic key or fingerprint.
+
  **given** 
 > my test environment has been set up correctly
 
@@ -49,7 +51,9 @@ Testing basic flows for purpose features.
 * Scanner could not read the finger from first time.
 
 # TC-2
-The ability of the administrator to create a new office room.
+
+### Feature: The ability of the administrator to create a new office room.
+
  **given** 
 > the web interface is started 
 
@@ -91,7 +95,7 @@ The ability of the administrator to create a new office room.
 
 # TC-3
 
-### The ability of the administrator to give access to a user to a specific office room
+### Feature: The ability of the administrator to give access to a user to a specific office room
 
  **given** 
 > the web interface is started and I'm logged in as an administrator
