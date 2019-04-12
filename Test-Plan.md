@@ -91,7 +91,7 @@ The ability of the administrator to create a new office room.
 
 # TC-3
 
-###The ability of the administrator to give access to a user to a specific office room
+### The ability of the administrator to give access to a user to a specific office room
 
  **given** 
 > the web interface is started and I'm logged in as an administrator
