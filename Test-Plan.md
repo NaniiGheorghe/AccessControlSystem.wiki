@@ -135,3 +135,34 @@ Testing basic flows for purpose features.
 #### Notes
 
 * Can be used drop-down from selecting user.
+
+# TC-4
+
+### Feature: The ability of the user to see all his accessible/inaccessible door locks(web/mobile).
+
+ **given** 
+> the web interface is started and I'm logged in as an operator
+
+**when** 
+> I click on 'Access Management' overview
+
+**then** 
+> I can see all my accessible and inaccessible door locks
+#### Pre-conditions
+
+* My test environment has been set up correctly
+* The web interface is started and I'm logged in as an operator
+
+#### Input data
+
+-
+
+#### Instructions
+
+| Step No. |  Step description | Expected result  | 
+| :-------------: |  -------------|  -------------| 
+| 1. | Navigate and click on 'Access Management' tab | The access management table content is loaded and I'm able to see all my accessible doors |
+
+#### Notes
+
+* Maybe is not implemented yet, check with developer :V.
