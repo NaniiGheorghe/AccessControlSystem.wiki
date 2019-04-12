@@ -19,7 +19,7 @@ Testing basic flows for purpose features.
 
 # Test cases
 
-# 1. TC-1
+# TC-1
 
  **given** 
 > my test environment has been set up correctly
