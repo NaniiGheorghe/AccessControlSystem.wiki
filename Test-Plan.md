@@ -30,7 +30,7 @@ Testing basic flows for purpose features.
 **then** 
 > The door should unlock, and the green bulb must light up.
 
-### Pre-conditions
+#### Pre-conditions
 
 * My test environment has been set up correctly
 
