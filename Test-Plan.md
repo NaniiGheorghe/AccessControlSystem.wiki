@@ -11,7 +11,7 @@ Testing basic flows for purpose features.
 
 ## Environment
 
-* The project can be found [here](https://github.com/NaniiGheorghe/AccessControlSystem)
+* The project source can be found [here](https://github.com/NaniiGheorghe/AccessControlSystem)
 
 ## Test cases
 
