@@ -47,3 +47,119 @@ Testing basic flows for purpose features.
 ### Notes
 
 * Scanner could not read the finger from first time.
+
+## 1. TC-1
+
+ **given** 
+> my test environment has been set up correctly
+
+**when** 
+> I scan my finger
+
+**then** 
+> The door should unlock, and the green bulb must light up.
+
+### Pre-conditions
+
+* My test environment has been set up correctly
+
+### Input data
+
+* Finger scan
+
+### Instructions
+
+| Step No. |  Step description | Expected result  | 
+| :-------------: |  -------------|  -------------| 
+| 1. | Scan finger | Door unlock and green bulb must light up.|
+
+### Notes
+
+* Scanner could not read the finger from first time.
+
+## 1. TC-1
+
+ **given** 
+> my test environment has been set up correctly
+
+**when** 
+> I scan my finger
+
+**then** 
+> The door should unlock, and the green bulb must light up.
+
+### Pre-conditions
+
+* My test environment has been set up correctly
+
+### Input data
+
+* Finger scan
+
+### Instructions
+
+| Step No. |  Step description | Expected result  | 
+| :-------------: |  -------------|  -------------| 
+| 1. | Scan finger | Door unlock and green bulb must light up.|
+
+### Notes
+
+* Scanner could not read the finger from first time.
+
+## 1. TC-1
+
+ **given** 
+> my test environment has been set up correctly
+
+**when** 
+> I scan my finger
+
+**then** 
+> The door should unlock, and the green bulb must light up.
+
+### Pre-conditions
+
+* My test environment has been set up correctly
+
+### Input data
+
+* Finger scan
+
+### Instructions
+
+| Step No. |  Step description | Expected result  | 
+| :-------------: |  -------------|  -------------| 
+| 1. | Scan finger | Door unlock and green bulb must light up.|
+
+### Notes
+
+* Scanner could not read the finger from first time.
+
+## 1. TC-1
+
+ **given** 
+> my test environment has been set up correctly
+
+**when** 
+> I scan my finger
+
+**then** 
+> The door should unlock, and the green bulb must light up.
+
+### Pre-conditions
+
+* My test environment has been set up correctly
+
+### Input data
+
+* Finger scan
+
+### Instructions
+
+| Step No. |  Step description | Expected result  | 
+| :-------------: |  -------------|  -------------| 
+| 1. | Scan finger | Door unlock and green bulb must light up.|
+
+### Notes
+
+* Scanner could not read the finger from first time.
