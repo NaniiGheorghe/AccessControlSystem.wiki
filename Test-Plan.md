@@ -1,13 +1,13 @@
 # Test plan for next features: 
 
 
-| Test case |  Description | 
-| :-------------: |  -------------| 
-| [TC-1](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Test-Plan#1-tc-1) | The ability of the user/administrator to open a door lock(if has access to it) using an electronic key or fingerprint. |
-| [TC-2](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Test-Plan#tc-2) | The ability of the administrator to create a new office room. |
-| [TC-3](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Test-Plan#tc-3) | The ability of the administrator to give access to a user to a specific office room |
-| [TC-4](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Test-Plan#tc-4) | The ability of the user to see all his accessible/inaccessible door locks(web/mobile). |
-| [TC-5](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Test-Plan#tc-5) | The ability of the administrator to delete a user. |
+| Test case | Feature |  Description | 
+| :-------------: |  -------------| -------------| 
+| [TC-1](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Test-Plan#1-tc-1) | [FT-1](https://github.com/NaniiGheorghe/AccessControlSystem/issues/1) | The ability of the user/administrator to open a door lock(if has access to it) using an electronic key or fingerprint. |
+| [TC-2](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Test-Plan#tc-2) |[FT-2](https://github.com/NaniiGheorghe/AccessControlSystem/issues/6) | The ability of the administrator to create a new office room. |
+| [TC-3](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Test-Plan#tc-3) | [FT-3](https://github.com/NaniiGheorghe/AccessControlSystem/issues/5) | The ability of the administrator to give access to a user to a specific office room |
+| [TC-4](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Test-Plan#tc-4) | [FT-4](https://github.com/NaniiGheorghe/AccessControlSystem/issues/10) | The ability of the user to see all his accessible/inaccessible door locks(web/mobile). |
+| [TC-5](https://github.com/NaniiGheorghe/AccessControlSystem/wiki/Test-Plan#tc-5) | [FT-5](https://github.com/NaniiGheorghe/AccessControlSystem/issues/22) | The ability of the administrator to delete a user. |
 
 
 ### Objective: 
